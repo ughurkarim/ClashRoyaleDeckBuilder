@@ -40,22 +40,14 @@ if(${QT_VERSION_MAJOR} GREATER_EQUAL 6)
         include/DeckSlotWidget.hpp
         DeckSlotWidget.cpp
         include/CardPickerDialog.hpp
-        CardPickerDialog.cpp   # 👈 include resources here
+        CardPickerDialog.cpp
     )
-
-# Define target properties for Android with Qt 6 as:
-#    set_property(TARGET deckBuilder2 APPEND PROPERTY QT_ANDROID_PACKAGE_SOURCE_DIR
-#                 ${CMAKE_CURRENT_SOURCE_DIR}/android)
-# For more information, see https://doc.qt.io/qt-6/qt-add-executable.html#target-creation
-
     qt_create_translation(QM_FILES ${CMAKE_SOURCE_DIR} ${TS_FILES})
 else()
     if(ANDROID)
         add_library(deckBuilder2 SHARED
             ${PROJECT_SOURCES}
         )
-# Define properties for Android with Qt 5 after find_package() calls as:
-#    set(ANDROID_PACKAGE_SOURCE_DIR "${CMAKE_CURRENT_SOURCE_DIR}/android")
     else()
         add_executable(deckBuilder2
             ${PROJECT_SOURCES}
@@ -67,9 +59,6 @@ endif()
 
 target_link_libraries(deckBuilder2 PRIVATE Qt${QT_VERSION_MAJOR}::Widgets)
 
-# Qt for iOS sets MACOSX_BUNDLE_GUI_IDENTIFIER automatically since Qt 6.1.
-# If you are developing for iOS or macOS you should consider setting an
-# explicit, fixed bundle identifier manually though.
 if(${QT_VERSION} VERSION_LESS 6.1.0)
   set(BUNDLE_ID_OPTION MACOSX_BUNDLE_GUI_IDENTIFIER com.example.deckBuilder2)
 endif()
@@ -91,4 +80,3 @@ install(TARGETS deckBuilder2
 if(QT_VERSION_MAJOR EQUAL 6)
     qt_finalize_executable(deckBuilder2)
 endif()
-

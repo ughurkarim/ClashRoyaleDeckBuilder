@@ -1,4 +1,3 @@
-# OS and editor cruft
 .DS_Store
 Thumbs.db
 .directory
@@ -10,7 +9,6 @@ Thumbs.db
 *.orig
 *.rej
 
-# CMake and build output
 /build/
 build/
 cmake-build-*/
@@ -22,14 +20,12 @@ compile_commands.json
 install_manifest.txt
 Testing/
 
-# Qt Creator and qmake user files
 CMakeLists.txt.user*
 *.pro.user*
 *.qbs.user*
 .qmake.cache
 .qmake.stash
 
-# Qt generated files
 moc_*.cpp
 qrc_*.cpp
 ui_*.h
@@ -43,7 +39,6 @@ ui_*.h
 *_pch.h.cpp
 *_resource.rc
 
-# Compiled objects, libraries, and app bundles
 *.a
 *.la
 *.lai
@@ -64,7 +59,6 @@ ui_*.h
 *.ilk
 *.dwo
 
-# Debug and crash output
 *.core
 *.debug
 core

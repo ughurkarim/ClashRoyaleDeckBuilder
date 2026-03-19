@@ -38,9 +38,9 @@ private:
 
     bool  m_isEvoSlot = false;
     bool  m_hasCard   = false;
-    bool  m_showEvo   = false;   // per-slot show flag (true when slot is evo)
+    bool  m_showEvo   = false;
     Card  m_card;
     QLabel* m_elixirBadge = nullptr;
 };
 
-#endif // DECKSLOTWIDGET_HPP
+#endif

@@ -40,4 +40,4 @@ struct Card {
     }
 };
 
-#endif // CARD_HPP
+#endif

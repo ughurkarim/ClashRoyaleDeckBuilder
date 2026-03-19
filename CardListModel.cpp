@@ -28,20 +28,15 @@ QVariant CardListModel::data(const QModelIndex &index, int role) const {
     case Qt::DisplayRole:
         return c.cardName;
     case Qt::DecorationRole: {
-        // Show evo art in the list if globally toggled AND available.
         const QString path = c.getImage(m_showEvo);
         QIcon icon(path);
         if (!icon.isNull()) return icon;
-        // Fallback to base art if evo image missing
         return QIcon(c.imagePath);
     }
     default:
         return {};
     }
 }
-
-// CardListModel.cpp
-
 
 void CardListModel::setCards(const QVector<Card> &cards) {
     beginResetModel();

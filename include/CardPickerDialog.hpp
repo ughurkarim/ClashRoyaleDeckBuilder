@@ -9,7 +9,6 @@ class QLabel;
 class QDialogButtonBox;
 class CardListModel;
 
-// --- Proxy that hides already-used cards (except the current slot’s card) and supports text search.
 class UsedFilter : public QSortFilterProxyModel {
     Q_OBJECT
 public:
@@ -37,11 +36,9 @@ protected:
         const QString name = sourceModel()->data(idx, Qt::DisplayRole).toString();
         if (name.isEmpty()) return false;
 
-        // hide if used, except allow the current slot's card
         if (name != m_current && m_used.contains(name))
             return false;
 
-        // simple case-insensitive contains for search
         if (!m_search.isEmpty() && !name.contains(m_search, Qt::CaseInsensitive))
             return false;
 
@@ -54,17 +51,14 @@ private:
     QString m_search;
 };
 
-// --- Dialog
 class CardPickerDialog : public QDialog {
     Q_OBJECT
 public:
     explicit CardPickerDialog(CardListModel* model, QWidget* parent = nullptr);
 
-    // Configure filtering
     void setUsed(const QSet<QString>& used);
     void setCurrentAllowed(const QString& name);
 
-    // Result
     QString selectedCardName() const { return m_selected; }
 
 private:

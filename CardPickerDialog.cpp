@@ -19,14 +19,11 @@ CardPickerDialog::CardPickerDialog(CardListModel* model, QWidget* parent)
     setModal(true);
     resize(720, 520);
 
-    // search bar
     search_ = new QLineEdit(this);
     search_->setPlaceholderText(tr("Search cards..."));
 
-    // hint label
     hint_ = new QLabel(tr("Pick a card for this slot. Cards already used in other slots are hidden."), this);
 
-    // list view
     view_ = new QListView(this);
     proxy_->setSourceModel(model_);
     view_->setModel(proxy_);
@@ -39,12 +36,10 @@ CardPickerDialog::CardPickerDialog(CardListModel* model, QWidget* parent)
     view_->setIconSize(QSize(96, 96));
     view_->setSelectionMode(QAbstractItemView::SingleSelection);
 
-    // OK/Cancel
     buttons_ = new QDialogButtonBox(QDialogButtonBox::Ok | QDialogButtonBox::Cancel, this);
     connect(buttons_, &QDialogButtonBox::accepted, this, &CardPickerDialog::onAccept);
     connect(buttons_, &QDialogButtonBox::rejected, this, &QDialog::reject);
 
-    // Layout
     auto* top = new QHBoxLayout();
     top->addWidget(search_);
     auto* lay = new QVBoxLayout(this);
@@ -53,10 +48,8 @@ CardPickerDialog::CardPickerDialog(CardListModel* model, QWidget* parent)
     lay->addWidget(view_);
     lay->addWidget(buttons_);
 
-    // search behavior
     connect(search_, &QLineEdit::textChanged, this, &CardPickerDialog::onSearchChanged);
 
-    // Double-click selects immediately
     connect(view_, &QListView::doubleClicked, this, [this](const QModelIndex&){
         onAccept();
     });

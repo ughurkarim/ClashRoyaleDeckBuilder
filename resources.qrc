@@ -127,8 +127,6 @@
     <file>assets/cards/tower_princess.png</file>
     <file>assets/cards/vines.png</file>
     <file>assets/cards/void.png</file>
-
-        <!-- Evo images -->
     <file>assets/evos/dart-goblin-ev1.png</file>
     <file>assets/evos/electro-dragon-ev1.png</file>
     <file>assets/evos/executioner-ev1.png</file>

@@ -18,17 +18,17 @@ DeckSlotWidget::DeckSlotWidget(bool evoSlot, QWidget* parent)
     setFrameShape(QFrame::Box);
     setMinimumSize(100, 140);
 
-    setEvoSlot(m_isEvoSlot); // also sets the style sheet
+    setEvoSlot(m_isEvoSlot);
     setText("Empty");
     m_elixirBadge = new QLabel(this);
     m_elixirBadge->setStyleSheet("background:#222; color:#fff; border-radius:9px; padding:0 6px; font-weight:bold;");
-    m_elixirBadge->move(width()-30, height()-22); // rough anchor; adjusted in resizeEvent
+    m_elixirBadge->move(width()-30, height()-22);
     m_elixirBadge->hide();
 }
 
 void DeckSlotWidget::setEvoSlot(bool enabled) {
     m_isEvoSlot = enabled;
-    m_showEvo   = enabled; // when slot is evo, display evo art if available
+    m_showEvo   = enabled;
     if (m_isEvoSlot)
         setStyleSheet("background: rgba(100,200,255,0.15); border: 1px solid #5aa;");
     else
@@ -60,7 +60,6 @@ void DeckSlotWidget::dragEnterEvent(QDragEnterEvent* e) {
     }
 }
 
-// DeckSlotWidget.cpp
 void DeckSlotWidget::dropEvent(QDropEvent* e) {
     if (!e->mimeData()->hasFormat(kCardMime)) return;
 
@@ -76,11 +75,8 @@ void DeckSlotWidget::dropEvent(QDropEvent* e) {
     c.imagePath    = o.value("image").toString();
     c.hasEvo       = o.value("hasEvo").toBool();
     c.evoImagePath = o.value("evoImage").toString();
-
-    // NEW: rarity
     c.rarity       = Card::rarityFromString(o.value("rarity").toString());
 
-    // tags
     if (o.contains("tags") && o["tags"].isArray()) {
         const auto arr = o["tags"].toArray();
         for (const auto& v : arr) c.tags << v.toString();
@@ -111,11 +107,9 @@ void DeckSlotWidget::refreshPixmap() {
 
 void DeckSlotWidget::mousePressEvent(QMouseEvent* e) {
     if (e->button() == Qt::RightButton && m_hasCard) {
-        // optional: no longer allow clearing to empty
-        // clearCard(); emit cleared(this);  // <- remove if you never want empty
-        emit clicked(this);                 // open picker instead
+        emit clicked(this);
     } else if (e->button() == Qt::LeftButton) {
-        emit clicked(this);                 // open picker
+        emit clicked(this);
     } else {
         QLabel::mousePressEvent(e);
     }
