@@ -1,82 +1,71 @@
-# This file is used to ignore files which are generated
-# ----------------------------------------------------------------------------
-
+# OS and editor cruft
+.DS_Store
+Thumbs.db
+.directory
+.vscode/
+.idea/
 *~
+.*.swp
 *.autosave
-*.a
-*.core
-*.moc
-*.o
-*.obj
 *.orig
 *.rej
-*.so
-*.so.*
-*_pch.h.cpp
-*_resource.rc
-*.qm
-.#*
-*.*#
-core
-!core/
-tags
-.DS_Store
-.directory
-*.debug
-Makefile*
-*.prl
-*.app
-moc_*.cpp
-ui_*.h
-qrc_*.cpp
-Thumbs.db
-*.res
-*.rc
-/.qmake.cache
-/.qmake.stash
 
-# qtcreator generated files
+# CMake and build output
+/build/
+build/
+cmake-build-*/
+CMakeCache.txt
+CMakeFiles/
+CTestTestfile.cmake
+cmake_install.cmake
+compile_commands.json
+install_manifest.txt
+Testing/
+
+# Qt Creator and qmake user files
+CMakeLists.txt.user*
 *.pro.user*
 *.qbs.user*
-CMakeLists.txt.user*
+.qmake.cache
+.qmake.stash
 
-# xemacs temporary files
-*.flc
-
-# Vim temporary files
-.*.swp
-
-# Visual Studio generated files
-*.ib_pdb_index
-*.idb
-*.ilk
-*.pdb
-*.sln
-*.suo
-*.vcproj
-*vcproj.*.*.user
-*.ncb
-*.sdf
-*.opensdf
-*.vcxproj
-*vcxproj.*
-
-# MinGW generated files
-*.Debug
-*.Release
-
-# Python byte code
-*.pyc
-
-# Binaries
-# --------
-*.dll
-*.exe
-
-# Directories with generated files
+# Qt generated files
+moc_*.cpp
+qrc_*.cpp
+ui_*.h
+*.moc
+*.qm
 .moc/
 .obj/
 .pch/
 .rcc/
 .uic/
-/build*/
+*_pch.h.cpp
+*_resource.rc
+
+# Compiled objects, libraries, and app bundles
+*.a
+*.la
+*.lai
+*.lib
+*.o
+*.obj
+*.slo
+*.lo
+*.so
+*.so.*
+*.dylib
+*.dll
+*.exe
+*.out
+*.app
+*.pdb
+*.idb
+*.ilk
+*.dwo
+
+# Debug and crash output
+*.core
+*.debug
+core
+!core/
