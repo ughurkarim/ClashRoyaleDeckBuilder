@@ -1,0 +1,1872 @@
+[
+  {
+    "name": "Electro Spirit",
+    "elixir": 1,
+    "image": ":/assets/assets/cards/electro_spirit.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "splash",
+      "reset",
+      "cycle",
+      "support",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Fire Spirit",
+    "elixir": 1,
+    "image": ":/assets/assets/cards/fire_spirit.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "splash",
+      "cycle",
+      "swarmControl",
+      "support",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Heal Spirit",
+    "elixir": 1,
+    "image": ":/assets/assets/cards/heal_spirit.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "support",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Ice Spirit",
+    "elixir": 1,
+    "image": ":/assets/assets/cards/ice_spirit.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "splash",
+      "control",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/ice-spirit-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Skeletons",
+    "elixir": 1,
+    "image": ":/assets/assets/cards/skeletons.png",
+    "tags": [
+      "troop",
+      "ground",
+      "swarm",
+      "cycle",
+      "distractor",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/skeletons-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Barbarian Barrel",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/barbarian_barrel.png",
+    "tags": [
+      "spell",
+      "smallSpell",
+      "directDamage",
+      "ground",
+      "spawn",
+      "spawnClear",
+      "control",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Bats",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/bats.png",
+    "tags": [
+      "troop",
+      "air",
+      "swarm",
+      "airDefense",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/bats-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Bomber",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/bomber.png",
+    "tags": [
+      "troop",
+      "ground",
+      "ranged",
+      "splash",
+      "swarmControl",
+      "groundDefense",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/bomber-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Giant Snowball",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/giant_snowball.png",
+    "tags": [
+      "spell",
+      "smallSpell",
+      "airAndGround",
+      "control",
+      "knockback",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/giant-snowball-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Goblins",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/goblins.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "miniSwarm",
+      "cycle",
+      "bait",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Ice Golem",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/ice_golem.png",
+    "tags": [
+      "troop",
+      "ground",
+      "miniTank",
+      "distractor",
+      "deathDamage",
+      "control",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Little Prince",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/little_prince.png",
+    "tags": [
+      "troop",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Rage",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/rage.png",
+    "tags": [
+      "spell",
+      "smallSpell",
+      "buff",
+      "support",
+      "control",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Spear Goblins",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/spear_goblins.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "miniSwarm",
+      "airDefense",
+      "bait",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "The Log",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/the_log.png",
+    "tags": [
+      "spell",
+      "smallSpell",
+      "ground",
+      "directDamage",
+      "knockback",
+      "spawnClear",
+      "cycle",
+      "control",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Wall Breakers",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/wall_breakers.png",
+    "tags": [
+      "troop",
+      "ground",
+      "duo",
+      "buildingTargeting",
+      "winCondition",
+      "bridgeSpam",
+      "siege",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/wall-breakers-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Zap",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/zap.png",
+    "tags": [
+      "spell",
+      "smallSpell",
+      "airAndGround",
+      "reset",
+      "spawnClear",
+      "directDamage",
+      "cycle",
+      "cheapCycle"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/zap-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Berserker",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/berserker.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Goblin Curse",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/goblin_curse.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Mirror",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/mirror.png",
+    "tags": [
+      "troop",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Suspicious Bush",
+    "elixir": 2,
+    "image": ":/assets/assets/cards/suspicious_bush.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "cheapCycle"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Archers",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/archers.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "duo",
+      "airDefense",
+      "support",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/archers-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Arrows",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/arrows.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "airAndGround",
+      "directDamage",
+      "spawnClear",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Bandit",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/bandit.png",
+    "tags": [
+      "troop",
+      "ground",
+      "dash",
+      "melee",
+      "bridgeSpam",
+      "singleTarget",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Cannon",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/cannon.png",
+    "tags": [
+      "building",
+      "groundDefense",
+      "singleTarget",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/cannon-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Clone",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/clone.png",
+    "tags": [
+      "spell",
+      "control",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Dart Goblin",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/dart_goblin.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "glassCannon",
+      "airDefense",
+      "bait",
+      "support",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/dart-goblin-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Earthquake",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/earthquake.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "buildingDamage",
+      "ground",
+      "control",
+      "directDamage",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Elixir Golem",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/elixir_golem.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "buildingTargeting",
+      "spawnOnDeath",
+      "winCondition",
+      "beatdown",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Firecracker",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/firecracker.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "splash",
+      "glassCannon",
+      "bait",
+      "support",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/firecracker-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Fisherman",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/fisherman.png",
+    "tags": [
+      "troop",
+      "ground",
+      "control",
+      "pull",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Goblin Barrel",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/goblin_barrel.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "spawn",
+      "bait",
+      "winCondition",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/goblin-barrel-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Goblin Gang",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/goblin_gang.png",
+    "tags": [
+      "troop",
+      "mixed",
+      "swarm",
+      "bait",
+      "airDefense",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Guards",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/guards.png",
+    "tags": [
+      "troop",
+      "ground",
+      "shielded",
+      "miniSwarm",
+      "melee",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Ice Wizard",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/ice_wizard.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "control",
+      "splash",
+      "airDefense",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Knight",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/knight.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "miniTank",
+      "support",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/knight-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Mega Minion",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/mega_minion.png",
+    "tags": [
+      "troop",
+      "air",
+      "singleTarget",
+      "airDefense",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Miner",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/miner.png",
+    "tags": [
+      "troop",
+      "ground",
+      "utility",
+      "chip",
+      "winCondition",
+      "control",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Minions",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/minions.png",
+    "tags": [
+      "troop",
+      "air",
+      "miniSwarm",
+      "airDefense",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Princess",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/princess.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "splash",
+      "longRange",
+      "bait",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Royal Delivery",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/royal_delivery.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "spawn",
+      "defensive",
+      "airAndGround",
+      "spawnClear",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Royal Ghost",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/royal_ghost.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "splash",
+      "stealth",
+      "bridgeSpam",
+      "support",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Skeleton Army",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/skeleton_army.png",
+    "tags": [
+      "troop",
+      "ground",
+      "swarm",
+      "bait",
+      "distractor",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Skeleton Barrel",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/skeleton_barrel.png",
+    "tags": [
+      "troop",
+      "air",
+      "buildingTargeting",
+      "spawnOnDeath",
+      "bait",
+      "winCondition",
+      "lowCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/skeleton-barrel-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Tombstone",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/tombstone.png",
+    "tags": [
+      "building",
+      "spawner",
+      "groundDefense",
+      "distractor",
+      "swarm",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Tornado",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/tornado.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "control",
+      "airAndGround",
+      "reposition",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Vines",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/vines.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Void",
+    "elixir": 3,
+    "image": ":/assets/assets/cards/void.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "lowCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Baby Dragon",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/baby_dragon.png",
+    "tags": [
+      "troop",
+      "air",
+      "splash",
+      "airDefense",
+      "support",
+      "swarmControl",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/baby-dragon-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Battle Healer",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/battle_healer.png",
+    "tags": [
+      "troop",
+      "ground",
+      "support",
+      "healer",
+      "miniTank",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Battle Ram",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/battle_ram.png",
+    "tags": [
+      "troop",
+      "ground",
+      "charge",
+      "buildingTargeting",
+      "spawnOnDeath",
+      "bridgeSpam",
+      "winCondition",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/battle-ram-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Bomb Tower",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/bomb_tower.png",
+    "tags": [
+      "building",
+      "splash",
+      "groundDefense",
+      "swarmControl",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Dark Prince",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/dark_prince.png",
+    "tags": [
+      "troop",
+      "ground",
+      "charge",
+      "splash",
+      "shielded",
+      "bridgeSpam",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Electro Wizard",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/electro_wizard.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "reset",
+      "support",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Flying Machine",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/flying_machine.png",
+    "tags": [
+      "troop",
+      "air",
+      "ranged",
+      "singleTarget",
+      "airDefense",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Freeze",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/freeze.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "control",
+      "stunLike",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Furnace",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/furnace.png",
+    "tags": [
+      "building",
+      "spawner",
+      "chip",
+      "swarmControl",
+      "support",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/furnace-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Goblin Cage",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/goblin_cage.png",
+    "tags": [
+      "building",
+      "groundDefense",
+      "spawnOnDeath",
+      "distractor",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/goblin-cage-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Goblin Drill",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/goblin_drill.png",
+    "tags": [
+      "building",
+      "winCondition",
+      "spawn",
+      "bait",
+      "chip",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/goblin-drill-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Goblin Hut",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/goblin_hut.png",
+    "tags": [
+      "building",
+      "spawner",
+      "swarm",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Golden Knight",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/golden_knight.png",
+    "tags": [
+      "troop",
+      "ground",
+      "dashChain",
+      "bridgeSpam",
+      "control",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Hog Rider",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/hog_rider.png",
+    "tags": [
+      "troop",
+      "ground",
+      "buildingTargeting",
+      "winCondition",
+      "bridgeSpam",
+      "singleTarget",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Hunter",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/hunter.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "shotgunCone",
+      "splashLike",
+      "airDefense",
+      "tankKiller",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/hunter-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Inferno Dragon",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/inferno_dragon.png",
+    "tags": [
+      "troop",
+      "air",
+      "singleTarget",
+      "scalingDamage",
+      "tankKiller",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/inferno-dragon-ev1.png",
+    "rarity": "legendary"
+  },
+  {
+    "name": "Lumberjack",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/lumberjack.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "deathBuff",
+      "support",
+      "bridgeSpam",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/lumberjack-ev1.png",
+    "rarity": "legendary"
+  },
+  {
+    "name": "Magic Archer",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/magic_archer.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "piercing",
+      "support",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Mighty Miner",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/mighty_miner.png",
+    "tags": [
+      "troop",
+      "ground",
+      "miniTank",
+      "control",
+      "utility",
+      "chip",
+      "winCondition",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Mini Pekka",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/mini_pekka.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "singleTarget",
+      "tankKiller",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Mortar",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/mortar.png",
+    "tags": [
+      "building",
+      "siege",
+      "winCondition",
+      "splash",
+      "ground",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/mortar-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Mother Witch",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/mother_witch.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "antiSwarm",
+      "spawner",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Musketeer",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/musketeer.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "airDefense",
+      "support",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/musketeer-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Night Witch",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/night_witch.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "spawner",
+      "support",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Phoenix",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/phoenix.png",
+    "tags": [
+      "troop",
+      "air",
+      "melee",
+      "spawnOnDeath",
+      "revive",
+      "airDefense",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Poison",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/poison.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "DoT",
+      "airAndGround",
+      "control",
+      "spawnClear",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Skeleton King",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/skeleton_king.png",
+    "tags": [
+      "troop",
+      "ground",
+      "miniTank",
+      "spawner",
+      "swarmSynergy",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Tesla",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/tesla.png",
+    "tags": [
+      "building",
+      "singleTarget",
+      "groundDefense",
+      "airDefense",
+      "utility",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/tesla-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Valkyrie",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/valkyrie.png",
+    "tags": [
+      "troop",
+      "ground",
+      "melee",
+      "splash",
+      "miniTank",
+      "swarmControl",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/valkyrie-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Zappies",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/zappies.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "reset",
+      "control",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Goblin Demolisher",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/goblin_demolisher.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Rune Giant",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/rune_giant.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Skeleton Dragons",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/skeleton_dragons.png",
+    "tags": [
+      "troop",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Fireball",
+    "elixir": 4,
+    "image": ":/assets/assets/cards/fireball.png",
+    "tags": [
+      "spell",
+      "mediumSpell",
+      "directDamage",
+      "spawnClear",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Archer Queen",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/archer_queen.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "glassCannon",
+      "airDefense",
+      "support",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Balloon",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/balloon.png",
+    "tags": [
+      "troop",
+      "air",
+      "buildingTargeting",
+      "winCondition",
+      "deathDamage",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Barbarians",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/barbarians.png",
+    "tags": [
+      "troop",
+      "ground",
+      "miniSwarm",
+      "melee",
+      "groundDefense",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/barbarians-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Bowler",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/bowler.png",
+    "tags": [
+      "troop",
+      "ground",
+      "ranged",
+      "lineSplash",
+      "knockback",
+      "swarmControl",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Cannon Cart",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/cannon_cart.png",
+    "tags": [
+      "troop",
+      "ground",
+      "ranged",
+      "singleTarget",
+      "support",
+      "hybridBuilding",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Electro Dragon",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/electro_dragon.png",
+    "tags": [
+      "troop",
+      "air",
+      "chain",
+      "reset",
+      "splash",
+      "airDefense",
+      "support",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/electro-dragon-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Executioner",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/executioner.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "boomerangLine",
+      "splash",
+      "swarmControl",
+      "support",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/executioner-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Giant",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/giant.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "buildingTargeting",
+      "winCondition",
+      "beatdown",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Graveyard",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/graveyard.png",
+    "tags": [
+      "spell",
+      "winCondition",
+      "spawn",
+      "swarm",
+      "chip",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Inferno Tower",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/inferno_tower.png",
+    "tags": [
+      "building",
+      "singleTarget",
+      "tankKiller",
+      "groundDefense",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Minion Horde",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/minion_horde.png",
+    "tags": [
+      "troop",
+      "air",
+      "swarm",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Monk",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/monk.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "control",
+      "reflect",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Prince",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/prince.png",
+    "tags": [
+      "troop",
+      "ground",
+      "charge",
+      "singleTarget",
+      "tankKiller",
+      "bridgeSpam",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Ram Rider",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/ram_rider.png",
+    "tags": [
+      "troop",
+      "ground",
+      "buildingTargeting",
+      "winCondition",
+      "snare",
+      "control",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Rascals",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/rascals.png",
+    "tags": [
+      "troop",
+      "mixed",
+      "trio",
+      "support",
+      "airDefense",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Royal Hogs",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/royal_hogs.png",
+    "tags": [
+      "troop",
+      "ground",
+      "buildingTargeting",
+      "winCondition",
+      "swarm",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Witch",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/witch.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "splash",
+      "spawner",
+      "support",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/witch-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Wizard",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/wizard.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "ranged",
+      "splash",
+      "glassCannon",
+      "airDefense",
+      "swarmControl",
+      "mediumCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/wizard-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Goblin Machine",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/goblin_machine.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Goblinstein",
+    "elixir": 5,
+    "image": ":/assets/assets/cards/goblinstein.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "mediumCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Elite Barbarians",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/elite_barbarians.png",
+    "tags": [
+      "troop",
+      "ground",
+      "duo",
+      "melee",
+      "bridgeSpam",
+      "singleTarget",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "common"
+  },
+  {
+    "name": "Elixir Collector",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/elixir_collector.png",
+    "tags": [
+      "building",
+      "economy",
+      "support",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Giant Skeleton",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/giant_skeleton.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "deathDamage",
+      "control",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Goblin Giant",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/goblin_giant.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "buildingTargeting",
+      "spawn",
+      "winCondition",
+      "beatdown",
+      "heavyCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/goblin-giant-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Lightning",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/lightning.png",
+    "tags": [
+      "spell",
+      "heavySpell",
+      "directDamage",
+      "reset",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Rocket",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/rocket.png",
+    "tags": [
+      "spell",
+      "heavySpell",
+      "directDamage",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Royal Giant",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/royal_giant.png",
+    "tags": [
+      "troop",
+      "ground",
+      "ranged",
+      "buildingTargeting",
+      "tank",
+      "winCondition",
+      "heavyCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/royal-giant-ev1.png",
+    "rarity": "common"
+  },
+  {
+    "name": "Sparky",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/sparky.png",
+    "tags": [
+      "troop",
+      "ground",
+      "ranged",
+      "charge",
+      "tankKiller",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "X-bow",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/x-bow.png",
+    "tags": [
+      "building",
+      "siege",
+      "winCondition",
+      "ground",
+      "ranged",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Barbarian Hut",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/barbarian_hut.png",
+    "tags": [
+      "building",
+      "spawner",
+      "groundDefense",
+      "swarm",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  },
+  {
+    "name": "Boss Bandit",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/boss_bandit.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "champion"
+  },
+  {
+    "name": "Spirit Empress",
+    "elixir": 6,
+    "image": ":/assets/assets/cards/spirit_empress.png",
+    "tags": [
+      "custom",
+      "unknown",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Lava Hound",
+    "elixir": 7,
+    "image": ":/assets/assets/cards/lava_hound.png",
+    "tags": [
+      "troop",
+      "air",
+      "tank",
+      "buildingTargeting",
+      "spawnOnDeath",
+      "winCondition",
+      "beatdown",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "legendary"
+  },
+  {
+    "name": "Mega Knight",
+    "elixir": 7,
+    "image": ":/assets/assets/cards/mega_knight.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "splash",
+      "jump",
+      "bridgeSpam",
+      "heavyCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/mega-knight-ev1.png",
+    "rarity": "legendary"
+  },
+  {
+    "name": "Pekka",
+    "elixir": 7,
+    "image": ":/assets/assets/cards/pekka.png",
+    "tags": [
+      "troop",
+      "ground",
+      "singleTarget",
+      "tankKiller",
+      "miniTank",
+      "heavyCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/pekka-ev1.png",
+    "rarity": "epic"
+  },
+  {
+    "name": "Royal Recruits",
+    "elixir": 7,
+    "image": ":/assets/assets/cards/royal_recruits.png",
+    "tags": [
+      "troop",
+      "ground",
+      "swarm",
+      "splitLane",
+      "shielded",
+      "heavyCost"
+    ],
+    "evo": true,
+    "evoImage": ":/assets/assets/evos/royal-recruits-ev1.png",
+    "rarity": "rare"
+  },
+  {
+    "name": "Electro Giant",
+    "elixir": 7,
+    "image": ":/assets/assets/cards/electro_giant.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "buildingTargeting",
+      "winCondition",
+      "auraDamage",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Golem",
+    "elixir": 8,
+    "image": ":/assets/assets/cards/golem.png",
+    "tags": [
+      "troop",
+      "ground",
+      "tank",
+      "buildingTargeting",
+      "spawnOnDeath",
+      "winCondition",
+      "beatdown",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "epic"
+  },
+  {
+    "name": "Three Musketeers",
+    "elixir": 9,
+    "image": ":/assets/assets/cards/three_musketeers.png",
+    "tags": [
+      "troop",
+      "airAndGround",
+      "trio",
+      "ranged",
+      "glassCannon",
+      "splitLane",
+      "support",
+      "heavyCost"
+    ],
+    "evo": false,
+    "rarity": "rare"
+  }
+]
