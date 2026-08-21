@@ -102,5 +102,6 @@ cmake --build build
 The project can also be opened directly in Qt Creator using `CMakeLists.txt`.
 
 ## 🎥 Video
+https://github.com/user-attachments/assets/fdcb77e6-6a81-49e2-83cb-29b5c0b220ac
 
-[![Clash Royale Deck Builder Demo](https://img.youtube.com/vi/HkP-oIaV3Xc/maxresdefault.jpg)](https://www.youtube.com/watch?v=HkP-oIaV3Xc)
+
