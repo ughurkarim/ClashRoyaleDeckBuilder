@@ -1,8 +1,8 @@
-# ⚔️ Clash Royale Deck Builder
+# Clash Royale Deck Builder
 
 A desktop Clash Royale deck builder and analyzer built with C++ and Qt. Users can create eight-card decks, manage Evolutions and Champions, track average elixir, and evaluate their deck across attack, defense, synergy, and free-to-play viability.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 * C++17
 * Qt Widgets
@@ -12,7 +12,7 @@ A desktop Clash Royale deck builder and analyzer built with C++ and Qt. Users ca
 * nlohmann/json
 * Qt Resource System
 
-## ✨ Features
+## Features
 
 * Searchable Clash Royale card library
 * Eight-card deck builder
@@ -24,7 +24,7 @@ A desktop Clash Royale deck builder and analyzer built with C++ and Qt. Users ca
 * Detailed feedback explaining weaknesses in each score
 * Card data and artwork loaded from structured JSON
 
-## 🎮 What Users Can Do
+## What Users Can Do
 
 Users can select cards from the card library to create a complete Clash Royale deck.
 
@@ -40,7 +40,7 @@ Users can also:
 * Select a score to see what is hurting the deck
 * Experiment with different deck combinations and compare the results
 
-## 🧩 The Process
+## The Process
 
 I started by organizing the card data in JSON, including each card's name, elixir cost, rarity, artwork, gameplay tags, and Evolution availability.
 
@@ -52,7 +52,7 @@ Once the core deck builder was working, I added the analysis system. Cards are a
 
 I used CMake to configure the C++/Qt project and Qt's resource system to package the card data and artwork with the application.
 
-## 📚 What I Learned
+## What I Learned
 
 This project gave me more experience working with C++ and Qt while structuring a desktop application beyond a single interface.
 
@@ -70,9 +70,9 @@ I learned how to:
 
 One of the main challenges was keeping the deck state synchronized with the interface while handling duplicate cards, Champions, Evolutions, and live deck analysis.
 
-## 🚀 How to Run the Project
+## How to Run the Project
 
-### 📋 Requirements
+### Requirements
 
 * CMake 3.16+
 * C++17-compatible compiler
@@ -80,20 +80,20 @@ One of the main challenges was keeping the deck state synchronized with the inte
 * Qt Widgets
 * Qt Linguist Tools
 
-### 📥 Clone the Repository
+### Clone the Repository
 
 ```bash
 git clone https://github.com/ughurkarim/ClashRoyaleDeckBuilder.git
 cd ClashRoyaleDeckBuilder
 ```
 
-### ⚙️ Configure
+### Configure
 
 ```bash
 cmake -S . -B build
 ```
 
-### 🔨 Build
+### Build
 
 ```bash
 cmake --build build
@@ -101,7 +101,7 @@ cmake --build build
 
 The project can also be opened directly in Qt Creator using `CMakeLists.txt`.
 
-## 🎥 Video
+## Video
 https://github.com/user-attachments/assets/fdcb77e6-6a81-49e2-83cb-29b5c0b220ac
 
 
